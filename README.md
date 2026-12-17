@@ -6,6 +6,9 @@
 </p>
 
 <p align="center">
+  <a href="https://arthurgabriel.dev">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-111111?style=flat-square" alt="Portfólio">
+  </a>
   <a href="https://www.linkedin.com/in/arthur-gabriel-45316128b/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn">
   </a>
@@ -33,7 +36,7 @@ Longe do código, treino Jiu-Jitsu e leio bastante. Também anoto ideias soltas,
 | --- | --- | --- |
 | **[Leaf & Lore](https://github.com/arturity7/leafandlore)** | Jogo de fazenda em pixel art em que as histórias vêm dos livros que você já leu. Projeto pessoal, criado em parceria com o Claude. | Godot · Python |
 | **[Maze Escape](https://github.com/arturity7/Maze-Escape)** | Labirinto no escuro: as paredes são invisíveis e só aparecem com um pulso de eco-localização. Trabalho em grupo da faculdade. | Python · Pygame |
-| **[Portfólio](https://github.com/arturity7/arthur-portifolio)** | Meu site, em português e inglês, com os projetos girando num anel no centro da tela. | Next.js · React · TypeScript |
+| **[Portfólio](https://github.com/arturity7/arthur-portifolio)** | Meu site, em português e inglês, com os projetos girando num anel no centro da tela. [Ver no ar](https://arthurgabriel.dev). | Next.js · React · TypeScript |
 | **[WhatMusic](https://github.com/arturity7/whatmusic)** | Encontra uma música a partir de um trecho da letra, de uma descrição ou da sua voz, com um modelo de IA rodando localmente. | Node.js · Express · Ollama |
 
 ## O que eu uso
