@@ -1,13 +1,13 @@
 <h1 align="center">Arthur Gabriel</h1>
 
 <p align="center">
-  Estudante de Engenharia de Software · Desenvolvedor full-stack<br>
-  Construo aplicações web e produtos SaaS com <strong>Java</strong>, <strong>TypeScript</strong>, <strong>Angular</strong> e <strong>Node.js</strong>.
+  Desenvolvedor RPA na DW LAW · Estudante de Engenharia de Software na PUC Minas<br>
+  Belo Horizonte, MG
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/arthur-gabriel-45316128b/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn">
   </a>
   <a href="mailto:gabrielarthur730@gmail.com">
     <img src="https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white" alt="Email">
@@ -19,52 +19,37 @@
 
 ---
 
-## Sobre
+## Sobre mim
 
-Sou estudante de Engenharia de Software na **PUC Minas** e aprendo construindo. Em vez de parar no tutorial, pego uma ideia e levo até o fim — interface, API, banco de dados, deploy — porque é aí que os problemas de verdade aparecem.
+Comecei a programar fazendo sites e pequenos jogos no navegador, e foi assim que percebi que queria trabalhar com isso. Gosto de entender como uma coisa funciona por dentro antes de mexer nela.
 
+No trabalho, escrevo robôs que automatizam processos que antes eram feitos à mão. Na faculdade, estou indo além da tela: estruturas de dados, orientação a objetos e arquitetura. Por fora, faço sites para clientes e projetos meus.
 
-## Tecnologias
-
-**Linguagens** — Java · TypeScript · JavaScript · Python · C · HTML · CSS / SCSS
-
-**Frontend** — Angular · Layouts responsivos e mobile-first · Arquitetura em SCSS
-
-**Backend** — Node.js · Express · APIs REST
-
-**Dados e autenticação** — Supabase · PostgreSQL
-
-**IA** — Integração com LLM (Ollama) · busca em linguagem natural · construção de prompts
-
-**Ferramentas** — Git · GitHub · Vitest · Prettier · Figma · VS Code
+Longe do código, treino Jiu-Jitsu e leio bastante. Também anoto ideias soltas, e algumas delas viram os projetos aqui embaixo.
 
 ## Projetos
 
-| Projeto | O que faz | Stack |
+| Projeto | O que é | Feito com |
 | --- | --- | --- |
-| **[Trainify](https://github.com/arturity7/Trainify)** | App de gerenciamento de treinos com cadastro, autenticação e acompanhamento de exercícios. | Angular 21 · TypeScript · SCSS · Supabase |
-| **[WhatMusic](https://github.com/arturity7/whatmusic)** | Encontra uma música a partir de um trecho da letra, de uma descrição ou da sua voz, usando um LLM rodando localmente junto ao catálogo do iTunes. | Node.js · Express · Ollama · APIs REST |
-| **[Quiz dos Jubs](https://github.com/arturity7/Quiz-dos-Jubs)** | Quiz interativo mobile-first com progresso animado, raspadinhas e tela de resultado personalizada. | JavaScript · HTML · CSS |
-| **[DevLinks](https://github.com/arturity7/discoverprojet)** | Agregador de links criado a partir de um layout do Figma e [publicado no ar](https://arturity7.github.io/discoverprojet/) via GitHub Pages. | HTML · CSS · JavaScript · Figma |
+| **[Leaf & Lore](https://github.com/arturity7/leafandlore)** | Jogo de fazenda em pixel art em que as histórias vêm dos livros que você já leu. Projeto pessoal, criado em parceria com o Claude. | Godot · Python |
+| **[Maze Escape](https://github.com/arturity7/Maze-Escape)** | Labirinto no escuro: as paredes são invisíveis e só aparecem com um pulso de eco-localização. Trabalho em grupo da faculdade. | Python · Pygame |
+| **[Portfólio](https://github.com/arturity7/arthur-portifolio)** | Meu site, em português e inglês, com os projetos girando num anel no centro da tela. | Next.js · React · TypeScript |
+| **[WhatMusic](https://github.com/arturity7/whatmusic)** | Encontra uma música a partir de um trecho da letra, de uma descrição ou da sua voz, com um modelo de IA rodando localmente. | Node.js · Express · Ollama |
 
-## O que eu trago
+## O que eu uso
 
-- **Entrega ponta a ponta** — levo um produto da tela no Figma até o app publicado: interface, API, banco e autenticação inclusos.
-- **Aprendo stack nova rápido** — Angular, Supabase e Vitest eram todos desconhecidos para mim quando comecei o Trainify; aprendo pela documentação e entrego com a ferramenta.
-- **Integração de APIs** — serviços de terceiros, modelos de IA e dados coletados por scraping conectados a um backend funcionando.
-- **Cuidado com a interface** — layouts mobile-first e com animação que se seguram no celular de verdade, não só no inspetor do navegador.
-- **Idiomas** — Português (nativo) · Inglês (leitura e escrita técnica).
+**Linguagens:** Java · TypeScript · JavaScript · Python · C · SQL
 
-## Formação
+**Web:** Angular · React · Next.js · Node.js · Express · Spring Boot · HTML · CSS / SCSS
 
-**Bacharelado em Engenharia de Software** — Pontifícia Universidade Católica de Minas Gerais (PUC Minas) · em andamento
+**Dados:** PostgreSQL · Supabase · DBeaver
 
-## Estudando agora
+**Ferramentas:** Git · Figma · VS Code
 
-Testes automatizados com Vitest · arquitetura de aplicação e gerenciamento de estado · SQL e modelagem relacional · deploy em nuvem e CI.
+## Como achar as coisas por aqui
 
----
+Os repositórios são separados por topic:
 
-<p align="center">
-  <em>Aberto a estágios, colaborações e problemas interessantes — me chama no <a href="https://www.linkedin.com/in/arthur-gabriel-45316128b/">LinkedIn</a>.</em>
-</p>
+- [`faculdade`](https://github.com/search?q=user%3Aarturity7+topic%3Afaculdade+fork%3Atrue&type=repositories): trabalhos e atividades da PUC Minas
+- [`pessoal`](https://github.com/search?q=user%3Aarturity7+topic%3Apessoal&type=repositories): projetos meus
+- [`estudos`](https://github.com/search?q=user%3Aarturity7+topic%3Aestudos&type=repositories): os primeiros projetos, de quando eu estava começando
